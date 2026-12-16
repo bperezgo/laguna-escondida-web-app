@@ -1,9 +1,12 @@
 /**
- * WhatsApp business number, injected at build time from the environment so it
- * is never committed to the repository. Set PUBLIC_WHATSAPP_NUMBER in `.env`
- * (full number with country code, no spaces or symbols, e.g. 573001234567).
+ * WhatsApp business number: country code plus number, no spaces or symbols.
+ *
+ * Kept here on purpose. It used to come from PUBLIC_WHATSAPP_NUMBER and from
+ * the CMS, and the two drifted: production served a placeholder in some links
+ * and an old number in others. The number is public (it is printed on the
+ * menu), so one constant in code is the single source.
  */
-export const WHATSAPP_NUMBER = import.meta.env.PUBLIC_WHATSAPP_NUMBER ?? '';
+export const WHATSAPP_NUMBER = '573105347097';
 
 /** Build a wa.me link with an optional prefilled message. */
 export function whatsappHref(message = ''): string {

@@ -8,8 +8,9 @@ import type {
 } from '../types/funnel';
 
 // ── WhatsApp config ─────────────────────────────────────────────
-// Injected via env (PUBLIC_WHATSAPP_NUMBER) so the number is not committed.
-const WHATSAPP_NUMBER = import.meta.env.PUBLIC_WHATSAPP_NUMBER ?? '';
+// Same number as site/src/lib/whatsapp.ts. A constant, not an env var: the env
+// value drifted from the real number in production.
+const WHATSAPP_NUMBER = '573105347097';
 const WHATSAPP_MESSAGE = encodeURIComponent(
   'Hola! Vi el perfil de Laguna Escondida y me interesa información para celebrar un evento. 🎉'
 );

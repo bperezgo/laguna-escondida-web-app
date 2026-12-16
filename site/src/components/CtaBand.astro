@@ -20,7 +20,7 @@ const heading = ctaBand?.heading || t.ctaBand.heading;
 const primaryCta = ctaBand?.primaryCtaText || hero?.ctaPrimaryText || t.hero.ctaPrimary;
 const whatsappCta = ctaBand?.whatsappCtaText || t.ctaBand.whatsappCta;
 
-const waNumber = ctaBand?.whatsappNumber || hero?.whatsappNumber || WHATSAPP_NUMBER;
+const waNumber = WHATSAPP_NUMBER;
 const waMessage = ctaBand?.whatsappMessage || hero?.whatsappMessage || t.hero.waMessage;
 const waHref = `https://wa.me/${waNumber}?text=${encodeURIComponent(waMessage)}`;
 ---
