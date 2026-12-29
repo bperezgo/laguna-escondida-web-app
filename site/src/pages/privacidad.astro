@@ -2,7 +2,7 @@
 import LegalLayout from '../layouts/LegalLayout.astro';
 import { whatsappHref } from '../lib/whatsapp';
 
-const lastUpdated = '20 de octubre de 2026';
+const lastUpdated = '28 de diciembre de 2026';
 const email = 'lagunaescondida234@gmail.com';
 
 const waHref = whatsappHref('Hola, tengo una consulta sobre el tratamiento de mis datos personales.');
@@ -11,10 +11,10 @@ const waDeleteHref = whatsappHref('Hola, quiero solicitar la eliminación de mis
 
 <LegalLayout
   title="Política de Privacidad — Laguna Escondida | Marinilla, Antioquia"
-  description="Política de tratamiento de datos personales de Laguna Escondida Restaurante y Pesca S.A.S., conforme a la Ley 1581 de 2012 (Habeas Data, Colombia). Sitio web, WhatsApp, cookies y domicilios."
+  description="Política de tratamiento de datos personales de Laguna Escondida Restaurante y Pesca S.A.S., conforme a la Ley 1581 de 2012 (Habeas Data, Colombia). Sitio web, WhatsApp, Instagram, Messenger, cookies y domicilios."
   eyebrow="Legal · Habeas Data"
   heading="Política de Privacidad"
-  lead="Cómo recopilamos, usamos y protegemos tus datos personales en nuestro sitio web y en WhatsApp, conforme a la Ley 1581 de 2012 de Colombia."
+  lead="Cómo recopilamos, usamos y protegemos tus datos personales en nuestro sitio web y en WhatsApp, Instagram y Messenger, conforme a la Ley 1581 de 2012 de Colombia."
   breadcrumb="Privacidad"
   section="privacidad"
   lastUpdated={lastUpdated}
@@ -29,18 +29,26 @@ const waDeleteHref = whatsappHref('Hola, quiero solicitar la eliminación de mis
       <li><strong>WhatsApp:</strong> <a href={waHref} target="_blank" rel="noopener">escríbenos aquí</a></li>
     </ul>
     <p>
-      Esta política aplica a los datos que recopilamos a través de este sitio web, de nuestro
-      canal de WhatsApp (incluido nuestro asistente automatizado), de nuestras redes sociales
-      (Instagram, Facebook y TikTok) y de nuestras instalaciones.
+      Esta política aplica a los datos que recopilamos a través de este sitio web, de nuestros
+      canales de mensajería en WhatsApp, Instagram y Messenger (incluido nuestro asistente
+      automatizado), de nuestras redes sociales (Instagram, Facebook y TikTok) y de nuestras
+      instalaciones.
     </p>
   </section>
 
   <section class="legal-block" id="datos">
     <h2>2. Datos que recopilamos</h2>
-    <h3>Cuando nos escribes por WhatsApp</h3>
+    <h3>Cuando nos escribes por WhatsApp, Instagram o Messenger</h3>
     <ul>
-      <li>Tu número de teléfono y el nombre que nos compartas.</li>
-      <li>El contenido de los mensajes que intercambiamos contigo.</li>
+      <li>En WhatsApp, tu número de teléfono y el nombre de tu perfil o el que nos compartas.</li>
+      <li>
+        En Instagram y Messenger, el identificador de tu cuenta que nos entrega Meta, tu nombre de
+        perfil o de usuario si está disponible, y el teléfono que nos compartas.
+      </li>
+      <li>
+        El contenido de los mensajes que intercambiamos contigo, incluidas las fotos y las notas de
+        voz que nos envíes.
+      </li>
       <li>
         Los detalles de tus reservas, cotizaciones y pedidos (fecha, número de personas, productos,
         valor, estado del pedido).
@@ -76,9 +84,9 @@ const waDeleteHref = whatsappHref('Hola, quiero solicitar la eliminación de mis
   </section>
 
   <section class="legal-block" id="asistente-whatsapp">
-    <h2>3. Asistente automatizado de WhatsApp</h2>
+    <h2>3. Asistente automatizado de mensajería</h2>
     <p>
-      Los mensajes que nos envías por WhatsApp son respondidos inicialmente por un
+      Los mensajes que nos envías por WhatsApp, Instagram o Messenger son respondidos inicialmente por un
       <strong>asistente automatizado que utiliza inteligencia artificial</strong>. El asistente
       responde preguntas sobre nuestros servicios, horarios, menú y precios, y puede ayudarte a
       tomar un pedido a domicilio. Cuando no puede resolver tu solicitud, o cuando lo pides,
@@ -150,8 +158,10 @@ const waDeleteHref = whatsappHref('Hola, quiero solicitar la eliminación de mis
       y confidencialidad:
     </p>
     <ul>
-      <li><strong>Meta Platforms</strong> — WhatsApp Business, medición de anuncios de Facebook e Instagram.</li>
+      <li><strong>Meta Platforms</strong> — mensajería por WhatsApp, Instagram y Messenger, y medición de anuncios de Facebook e Instagram.</li>
       <li><strong>Anthropic</strong> — modelo de inteligencia artificial que genera las respuestas del asistente.</li>
+      <li><strong>OpenAI</strong> — conversión a texto de las notas de voz que nos envías, para poder responderlas.</li>
+      <li><strong>Discord</strong> — avisos a nuestro equipo cuando una conversación necesita atención de una persona.</li>
       <li><strong>Amazon Web Services</strong> — servidores y base de datos donde funciona el asistente.</li>
       <li><strong>Cloudflare</strong> — alojamiento de este sitio web.</li>
       <li><strong>Herramientas de monitoreo técnico</strong> — supervisión del funcionamiento del asistente; los números de teléfono se enmascaran antes de enviarse.</li>
@@ -182,7 +192,7 @@ const waDeleteHref = whatsappHref('Hola, quiero solicitar la eliminación de mis
         contables y tributarias colombianas.
       </li>
       <li>
-        <strong>Número de teléfono:</strong> mientras mantengamos una relación contigo o hasta que
+        <strong>Número de teléfono e identificador de tu cuenta:</strong> mientras mantengamos una relación contigo o hasta que
         solicites su eliminación.
       </li>
     </ul>
@@ -195,7 +205,7 @@ const waDeleteHref = whatsappHref('Hola, quiero solicitar la eliminación de mis
   <section class="legal-block" id="autorizacion">
     <h2>8. Autorización</h2>
     <p>
-      Al escribirnos por WhatsApp, enviarnos tu ubicación o realizar un pedido, nos autorizas a
+      Al escribirnos por WhatsApp, Instagram o Messenger, enviarnos tu ubicación o realizar un pedido, nos autorizas a
       tratar tus datos para las finalidades descritas en esta política. Puedes revocar esta
       autorización en cualquier momento, salvo cuando exista un deber legal o contractual de
       conservar la información.
@@ -226,8 +236,9 @@ const waDeleteHref = whatsappHref('Hola, quiero solicitar la eliminación de mis
     <p>
       La administración de Laguna Escondida atiende las consultas y reclamos sobre datos
       personales. Escríbenos a <a href={`mailto:${email}`}>{email}</a> o por
-      <a href={waHref} target="_blank" rel="noopener">WhatsApp</a>, indicando tu nombre, el número
-      de teléfono con el que nos contactaste y tu solicitud.
+      <a href={waHref} target="_blank" rel="noopener">WhatsApp</a>, indicando tu nombre, el canal
+      por el que nos escribiste, tu número de teléfono o nombre de usuario en ese canal, y tu
+      solicitud.
     </p>
     <ul>
       <li>
@@ -249,11 +260,15 @@ const waDeleteHref = whatsappHref('Hola, quiero solicitar la eliminación de mis
       <li>
         Escríbenos a <a href={`mailto:${email}`}>{email}</a> con el asunto
         <strong>«Eliminación de datos»</strong>, o envíanos un mensaje por
-        <a href={waDeleteHref} target="_blank" rel="noopener">WhatsApp</a>.
+        <a href={waDeleteHref} target="_blank" rel="noopener">WhatsApp</a>. También puedes pedirlo
+        en la misma conversación de Instagram o Messenger.
       </li>
-      <li>Indica el número de teléfono con el que nos contactaste.</li>
       <li>
-        Eliminaremos tus conversaciones, tu número y tu ubicación en un plazo máximo de quince
+        Indica el canal por el que nos escribiste y tu número de teléfono (WhatsApp) o tu nombre de
+        usuario o perfil (Instagram o Messenger).
+      </li>
+      <li>
+        Eliminaremos tus conversaciones, tu número o identificador y tu ubicación en un plazo máximo de quince
         (15) días hábiles, y te confirmaremos cuando esté hecho.
       </li>
     </ol>
