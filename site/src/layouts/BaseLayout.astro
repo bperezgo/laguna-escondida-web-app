@@ -12,6 +12,7 @@ interface Props {
 const { title, description, image = '/images/hero/lago-comedor-vista.jpg' } = Astro.props;
 const locale = (Astro.currentLocale ?? 'es') as Locale;
 const t = useTranslations(locale);
+const canonicalUrl = new URL(Astro.url.pathname, Astro.site).href;
 
 // Google Tag Manager container ID, from env only. If PUBLIC_GTM_ID is unset,
 // the GTM tag is not rendered at all (no default/fallback).
@@ -26,7 +27,7 @@ const gtmId = import.meta.env.PUBLIC_GTM_ID;
   <title>{title}</title>
   <meta name="description" content={description} />
   <meta name="keywords" content="pesca deportiva Antioquia, restaurante campestre Marinilla, truchera Medellin, pesca Yamu, Tilapia Roja, lago pesca Colombia" />
-  <link rel="canonical" href="https://lagunaescondida.com.co/" />
+  <link rel="canonical" href={canonicalUrl} />
 
   <!-- Google Consent Mode v2 — defaults (MUST load before GTM) -->
   <script is:inline>
@@ -116,7 +117,7 @@ const gtmId = import.meta.env.PUBLIC_GTM_ID;
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />
   <meta property="og:image" content={image} />
-  <meta property="og:url" content="https://laguna-escondida.com/" />
+  <meta property="og:url" content={canonicalUrl} />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="es_CO" />
 
@@ -127,7 +128,7 @@ const gtmId = import.meta.env.PUBLIC_GTM_ID;
     "@type": "Restaurant",
     "name": "Laguna Escondida",
     "description": "Restaurante campestre con pesca deportiva. 5 especies de peces: Yamu, Doradas, Cachama, Tilapia Roja y Tilapia Nilotica.",
-    "image": "https://lagunaescondida.com.co/images/hero/lago-comedor-vista.jpg",
+    "image": "https://laguna-escondida.com/images/hero/lago-comedor-vista.jpg",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Vereda La Primavera",
@@ -147,7 +148,7 @@ const gtmId = import.meta.env.PUBLIC_GTM_ID;
     },
     "servesCuisine": ["Pescados", "Comida Campestre", "Comida Colombiana"],
     "priceRange": "$50,000 - $90,000 COP",
-    "url": "https://lagunaescondida.com.co",
+    "url": "https://laguna-escondida.com",
     "telephone": "+57XXXXXXXXXX",
     "openingHoursSpecification": [
       {
