@@ -4,7 +4,7 @@ import tailwindcss from '@tailwindcss/vite';
 export default defineConfig({
   base: '/f/celebraciones',
   output: 'static',
-  site: 'https://lagunaescondida.com.co',
+  site: 'https://laguna-escondida.com',
   vite: {
     plugins: [tailwindcss()],
   },

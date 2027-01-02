@@ -5,7 +5,7 @@ import sitemap from '@astrojs/sitemap';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://lagunaescondida.com.co',
+  site: 'https://laguna-escondida.com',
   i18n: {
     defaultLocale: 'es',
     locales: ['es', 'en'],
